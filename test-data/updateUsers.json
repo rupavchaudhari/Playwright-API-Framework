@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Updated",
+    "username": "ax_updated",
+    "email": "alex_updated@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Bob Updated",
+    "username": "bx_updated",
+    "email": "bob_updated@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "Clex Updated",
+    "username": "cx_updated",
+    "email": "clex_updated@gmail.com"
+  }
+]
