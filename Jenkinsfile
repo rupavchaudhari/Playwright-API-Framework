@@ -2,13 +2,12 @@
 pipeline {
     agent any
 
-    stages {
-        stage('Checkout') {
-            steps {
-                checkout scm
-            }
-        }
+    environment {
+        TEST_ENV = 'qa'
+        BASE_URL = 'https://jsonplaceholder.typicode.com'
+    }
 
+    stages {
         stage('Install Dependencies') {
             steps {
                 bat 'npm ci'
@@ -25,7 +24,7 @@ pipeline {
             steps {
                 bat '''
                     start "MockServer" /B cmd /c "npx tsx utils/mockServer.ts"
-                    timeout /t 5 /nobreak
+                    powershell -NoProfile -Command "Start-Sleep -Seconds 5"
                     npx playwright test
                 '''
             }
