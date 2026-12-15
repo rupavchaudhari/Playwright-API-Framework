@@ -16,7 +16,7 @@ test('POST - Login and generate access token', async ({ request }) => {
     expect(responseBody.username).toBe('emilys');
     expect(responseBody.accessToken).toBeTruthy();
 
-    console.log('Access Token:', responseBody.accessToken);
+console.log('Access token generated successfully');
 });
 
 test('Login with an incorrect password', async({request})=>{
@@ -30,7 +30,7 @@ test('Login with an incorrect password', async({request})=>{
 
     expect(response1.status()).toBe(400);
     const responsebody1 = await response1.json();
-    console.log(responsebody1);
+    console.log('API response validated successfully');
     // Verify login failure message
     expect(responsebody1.message).toBeTruthy();
 

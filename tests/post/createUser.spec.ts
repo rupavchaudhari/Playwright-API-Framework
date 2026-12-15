@@ -24,6 +24,5 @@ test('POST - Create user details', async ({ request }) => {
     expect(responseBody.id).toBeTruthy();
     expect(responseBody.id).toEqual(expect.any(Number));
 
-    console.log('Response:', responseBody);
-
+    console.log('API response received successfully');
 });

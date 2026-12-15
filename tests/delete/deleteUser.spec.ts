@@ -13,6 +13,5 @@ test('DELETE - Delete user details', async ({ request }) => {
     // Validate empty response
     expect(responseBody).toEqual({});
 
-    console.log('Response after delete:', responseBody);
-
+console.log('DELETE request completed successfully');
 });

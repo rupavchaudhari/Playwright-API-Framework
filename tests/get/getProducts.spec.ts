@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('GET - Verify product details', async ({ request }) => {
 
     const response = await request.get('https://dummyjson.com/products?limit=5&skip=10');
-    console.log(response);
+    console.log('API response received successfully');
     expect(response.status()).toBe(200);
     const responsebody = await response.json();
     expect(responsebody.products.length).toBe(5);

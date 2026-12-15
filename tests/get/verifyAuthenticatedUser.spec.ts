@@ -25,7 +25,7 @@ test('POST - Login and generate access token', async ({ request }) => {
         });
     expect(getresponse.status()).toBe(200);
     const getresponsebody = await getresponse.json();
-    console.log(getresponsebody);
+    console.log('GET response received successfully');
     expect(getresponsebody.username).toBe('emilys');
 
 });

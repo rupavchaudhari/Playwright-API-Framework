@@ -1,11 +1,13 @@
 import { test, expect } from '@playwright/test';
 test('Get - Login without access token',async({request})=>{
 
-    const response = await request.get('https://dummyjson.com/auth/me');
-    console.log('Response status: ', response.status());
-    expect(response.status()).toBe(401);
-    console.log('status text: ',response.statusText());
-    console.log('Body: ', await response.text());
+const response = await request.get('https://dummyjson.com/auth/me');
+
+console.log('Response status:', response.status());
+
+expect(response.status()).toBe(401);
+
+console.log('Unauthorized access verified successfully');
 });
 
 test('GET - Access protected API with invalid token',async({request})=>{

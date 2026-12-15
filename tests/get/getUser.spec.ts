@@ -16,6 +16,5 @@ test('GET - Verify user details', async ({ request }) => {
     expect(responseBody.name).toBe('Leanne Graham');
     expect(responseBody.username).toBe('Bret');
 
-    console.log('Response:', responseBody);
-
+    console.log('API response received successfully');
 });
